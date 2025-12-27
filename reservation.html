@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+    <img src="POPUP.jpg" class="logo" alt="Logo">
+    <h1 id="serviceTitle"></h1>
+</header>
+
+<section class="reservation">
+    <div class="card">
+
+        <!-- DATE -->
+        <h2>Select a Date</h2>
+        <div class="calendar-header">
+            <button onclick="prevMonth()">‹</button>
+            <h3 id="monthYear"></h3>
+            <button onclick="nextMonth()">›</button>
+        </div>
+        <div id="calendar" class="calendar"></div>
+
+        <!-- TIME -->
+        <h2>Time Slot</h2>
+        <select id="timeSlot">
+            <option value="">Select time</option>
+            <option value="Morning">Morning</option>
+            <option value="Afternoon">Afternoon</option>
+            <option value="Evening">Evening</option>
+        </select>
+
+        <!-- PAX -->
+        <h2>Number of Pax</h2>
+        <select id="pax">
+            <p id="priceDisplay" style="
+    margin-top: 10px;
+    font-weight: bold;
+    color: #d97bc4;
+    text-align: center;
+">
+    Price: ₱0
+</p>
+    
+            <option value="">Select pax</option>
+            <option value="10">10 pax</option>
+            <option value="20">20 pax</option>
+            <option value="30">30 pax</option>
+            <option value="40">40 pax</option>
+            <option value="50">50 pax</option>
+        </select>
+
+        <!-- USER INFO -->
+        <h2>Your Details</h2>
+        <input type="text" id="name" placeholder="Your Name">
+        <input type="text" id="contact" placeholder="Contact Information">
+
+        <button class="hero-btn" onclick="bookReservation()">Confirm Reservation</button>
+        <p id="result"></p>
+
+    </div>
+</section>
+
+<footer>© 2025 Popup Mementos</footer>
+
+<!-- CONFIRM POPUP -->
+<div id="popup" class="popup">
+    <div class="popup-box">
+        <h3>Reservation Confirmed</h3>
+        <p>Your reservation has been saved.</p>
+        <button onclick="closePopup()">OK</button>
+    </div>
+</div>
+
+<footer></footer>
+
+<script src="web.js"></script>
+</body>
+</html>

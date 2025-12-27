@@ -1,0 +1,511 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff4fb;
+    color: #333;
+}
+
+h1, h2, h3 {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* ===== GLOBAL BUTTONS ===== */
+button, .hero-btn {
+    background: #d97bc4;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+/* ===== HERO ===== */
+.hero {
+    background: #f3c6ea;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.logo {
+    max-width: 180px;
+}
+
+/* ===== SECTIONS ===== */
+section {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+/* ===== INFO GRID ===== */
+.info-grid {
+    display: grid;
+    gap: 20px;
+}
+
+@media (min-width: 768px) {
+    .info-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* ===== CALENDAR ===== */
+.calendar,
+.admin-calendar {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 8px;
+}
+
+.day {
+    padding: 10px;
+    border-radius: 6px;
+    text-align: center;
+    cursor: pointer;
+    background: #f3c6ea;
+}
+
+.day.selected {
+    background: #d97bc4;
+    color: white;
+}
+
+.day.disabled {
+    background: #eee;
+    color: #999;
+    cursor: not-allowed;
+    text-decoration: line-through;
+}
+
+.day.today {
+    border: 2px solid #d97bc4;
+}
+
+/* ===== PRODUCT GALLERY ===== */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.gallery-item {
+    background: #fff;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    text-align: center;
+    transition: transform .2s ease;
+}
+
+.gallery-item:hover {
+    transform: translateY(-4px);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: auto;
+    max-height: 520px;
+    object-fit: contain;
+    border-radius: 12px;
+    cursor: zoom-in;
+}
+
+.book-btn {
+    margin-top: 15px;
+    width: 100%;
+    max-width: 220px;
+}
+
+/* ===== INFO BOARD ===== */
+.info-board {
+    background: #fdf0f7;
+    padding: 25px;
+    border-radius: 14px;
+    margin-top: 30px;
+    text-align: left;
+}
+
+.info-board h2 {
+    color: #d97bc4;
+}
+
+.info-board ul {
+    list-style: none;
+    padding: 0;
+}
+
+.info-board li {
+    padding: 8px 0;
+    border-bottom: 1px dashed #ddd;
+}
+
+.info-board .note {
+    color: #c0392b;
+    font-size: 14px;
+}
+
+/* ===== ADMIN ===== */
+.admin-login {
+    min-height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 12px;
+}
+
+.admin-login input {
+    padding: 10px 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.admin-login button {
+    margin-top: 6px;
+}
+
+.admin {
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px;
+}
+
+.admin-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.reservation-card {
+    background: #fff;
+    padding: 18px;
+    border-radius: 14px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+}
+
+.reservation-image {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 10px 0;
+}
+
+.reservation-meta {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.admin-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.admin-actions button {
+    flex: 1;
+    padding: 8px;
+}
+
+/* ===== PAYMENT STATUS ===== */
+.payment-status {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.payment-status.paid {
+    background: #eafaf1;
+    color: #2ecc71;
+}
+
+.payment-status.unpaid {
+    background: #fff3e0;
+    color: #e67e22;
+}
+
+/* ===== IMAGE ZOOM ===== */
+#imageZoom img {
+    max-width: 90vw;
+    max-height: 90vh;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: #f3c6ea;
+    text-align: center;
+    padding: 15px;
+}
+
+/* ===== RESERVATION PAGE ===== */
+.reservation {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.reservation h2 {
+    margin-top: 25px;
+    font-size: 18px;
+    color: #d97bc4;
+}
+
+#priceDisplay {
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 10px;
+    color: #c0392b;
+}
+
+.reservation select,
+.reservation input {
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.reservation button {
+    width: 100%;
+    margin-top: 20px;
+    font-size: 16px;
+    border-radius: 10px;
+}
+
+#result {
+    margin-top: 12px;
+    font-weight: 600;
+}
+
+/* ===== ADMIN HEADER ===== */
+.admin h2 {
+    margin-top: 40px;
+    margin-bottom: 15px;
+    color: #d97bc4;
+}
+
+/* ===== RESERVATION CARD ENHANCEMENT ===== */
+.reservation-card {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.reservation-card strong {
+    font-size: 18px;
+    color: #333;
+}
+
+.reservation-meta {
+    background: #fafafa;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+/* ===== PAYMENT BADGE ===== */
+.payment-status {
+    align-self: flex-start;
+}
+
+/* ===== ADMIN BUTTONS ===== */
+.admin-actions button {
+    font-weight: 600;
+}
+
+.admin-actions button:first-child {
+    background: #27ae60;
+}
+
+.admin-actions button:first-child:hover {
+    background: #219150;
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 600px) {
+    button, .hero-btn {
+        padding: 14px;
+        font-size: 16px;
+    }
+}
+
+.admin-calendar .day {
+    font-weight: bold;
+}
+
+.admin-calendar .available::after {
+    content: "✓";
+    display: block;
+    font-size: 12px;
+}
+
+.admin-calendar .partial::after {
+    content: "⚠";
+    display: block;
+    font-size: 12px;
+}
+
+.admin-calendar .full::after {
+    content: "✕";
+    display: block;
+    font-size: 12px;
+}
+
+.day.today {
+    border: 2px solid #d97bc4;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* ===== HEADER FIX ===== */
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding-top: 20px;
+}
+
+header .logo {
+    width: 120px;
+    margin-bottom: 10px;
+}
+
+#serviceTitle {
+    margin-top: 10px;
+}
+
+/* ===== PAGE CENTERING ===== */
+body {
+    background: #fff1f8;
+    min-height: 100vh;
+}
+
+/* ===== RESERVATION CARD CENTER ===== */
+.reservation {
+    max-width: 420px;
+    margin: 30px auto 60px;
+}
+
+.popup {
+    align-items: center;
+}
+
+/* ===== POPUP CENTER FIX ===== */
+
+.popup {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.4);
+    z-index: 999;
+}
+
+.popup {
+    justify-content: center;
+    align-items: center;
+}
+
+.popup-box {
+    margin: 0;
+}
+
+/* ===== RESERVATION PAGE IMPROVEMENTS ===== */
+.reservation {
+    display: flex;
+    justify-content: center;
+    padding: 60px 20px;
+}
+
+.reservation .card {
+    width: 100%;
+    max-width: 520px;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.reservation h2 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+    color: #d97bc4;
+}
+
+.reservation select,
+.reservation input {
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.reservation button {
+    margin-top: 25px;
+    width: 100%;
+    font-size: 16px;
+}
+
+#result {
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+header.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header.hero h1,
+header.hero p {
+    text-align: center;
+}
+
+/* ===== ADMIN PAGE POLISH ===== */
+.admin h2 {
+    margin-top: 40px;
+    margin-bottom: 15px;
+    color: #d97bc4;
+}
+
+.reservation-card {
+    position: relative;
+}
+
+.payment-status {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+}
+
+.admin-actions button {
+    font-weight: bold;
+}
+
+.calendar-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.calendar-header button {
+    width: 42px;
+    height: 42px;
+    font-size: 20px;
+    border-radius: 50%;
+    background: #d97bc4;
+    color: white;
+}

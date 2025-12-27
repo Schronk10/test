@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Popup Mementos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+    <img src="POPUP.jpg" class="logo" alt="Popup Mementos Logo">
+    <h1>Popup Mementos</h1>
+    <p class="tagline">Turning moments into memories</p>
+    <a href="#offerings" class="hero-btn">Reserve Now</a>
+</header>
+
+<section class="info">
+    <h2>What We Do</h2>
+    <p>
+        Popup Mementos creates customized souvenirs and pop-up gifts for events,
+        celebrations, and special moments.
+    </p>
+
+    <div class="info-grid">
+        <div>
+            <h3>Personalized</h3>
+            <p>Each memento is made to match your event.</p>
+        </div>
+        <div>
+            <h3>Perfect for Events</h3>
+            <p>Birthdays, weddings, anniversaries.</p>
+        </div>
+        <div>
+            <h3>Made with Care</h3>
+            <p>Thoughtful designs crafted to last.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ===== MERGED SERVICES + PRODUCTS ===== -->
+<section id="offerings" class="product-gallery">
+    <h2>What We Offer</h2>
+
+    <div class="gallery-grid">
+
+        <!-- ITEM 1 -->
+        <div class="gallery-item">
+            <img src="pop2.jpg" alt="Event Souvenir Package A"
+                 loading="lazy"
+                 onclick="zoomImage('pop2.jpg')">
+
+            <h3>Event Souvenirs – Package A</h3>
+
+            <button class="book-btn"
+                onclick="goToBooking('Event Souvenirs – Package A', 2500)">
+                Book This Package
+            </button>
+        </div>
+
+        <!-- ITEM 2 -->
+        <div class="gallery-item">
+            <img src="pop3.jpg" alt="Event Souvenir Package B"
+                 loading="lazy"
+                 onclick="zoomImage('pop3.jpg')">
+
+            <h3>Event Souvenirs – Package B</h3>
+
+            <button class="book-btn"
+                onclick="goToBooking('Event Souvenirs – Package B', 3000)">
+                Book This Package
+            </button>
+        </div>
+
+        <!-- ITEM 3 -->
+        <div class="gallery-item">
+            <img src="pop4.jpg" alt="Event Souvenir Package C"
+                 loading="lazy"
+                 onclick="zoomImage('pop4.jpg')">
+
+            <h3>Event Souvenirs – Package C</h3>
+
+            <button class="book-btn"
+                onclick="goToBooking('Event Souvenirs – Package C', 3500)">
+                Book This Package
+            </button>
+        </div>
+
+        <!-- ITEM 4 -->
+        <div class="gallery-item">
+            <img src="pop.jpg" alt="Event Souvenir Package D"
+                 loading="lazy"
+                 onclick="zoomImage('pop.jpg')">
+
+            <h3>Event Souvenirs – Package D</h3>
+
+            <button class="book-btn"
+                onclick="goToBooking('Event Souvenirs – Package D', 4000)">
+                Book This Package
+            </button>
+        </div>
+
+    </div>
+</section>
+
+<!-- ===== PACKAGE INFO ===== -->
+<section class="info-image">
+    <div class="info-board">
+        <h2>Package Information</h2>
+
+        <ul>
+            <li>🕒 <strong>4 hours</strong> event time</li>
+            <li>🎨 Custom themed packaging</li>
+            <li>👥 3–5 staff included</li>
+            <li>🎪 Themed booth setup</li>
+            <li>🚚 Transportation within Metro Manila</li>
+            <li class="note">❗ Not included: Alabang, Pasay, Muntinlupa</li>
+        </ul>
+    </div>
+</section>
+
+<section class="how">
+    <h2>How It Works</h2>
+    <ol>
+        <li>Choose a product or service</li>
+        <li>Select a date</li>
+        <li>Pick a time slot</li>
+        <li>Confirm reservation</li>
+    </ol>
+</section>
+
+<footer>
+    <p>© 2025 Popup Mementos</p>
+</footer>
+
+<!-- ===== IMAGE ZOOM ===== -->
+<div id="imageZoom" class="popup" onclick="closeZoom()">
+    <div class="popup-box">
+        <img id="zoomImg" src="" alt="Zoomed Package Image">
+    </div>
+</div>
+
+<script src="web.js"></script>
+</body>
+</html>

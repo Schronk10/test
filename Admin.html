@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Admin Dashboard</h1>
+    <p>Popup Mementos Reservations</p>
+</header>
+
+<section class="admin-login">
+    <h2>Admin Login</h2>
+    <input type="password" id="adminPassword" placeholder="Enter admin password">
+    <button onclick="checkAdmin()">Login</button>
+    <p id="loginError"></p>
+</section>
+
+<section class="admin" style="display:none">
+
+    <div class="card">
+    <h2>Analytics Overview</h2>
+
+    <h2>Admin Calendar</h2>
+    <div id="adminCalendar" class="calendar admin-calendar"></div>
+</div>
+    <div class="analytics-grid">
+        <div class="analytics-card">
+            <h3>Total Reservations</h3>
+            <p id="totalReservations">0</p>
+        </div>
+
+        <div class="analytics-card">
+            <h3>Total Revenue</h3>
+            <p id="totalRevenue">₱0</p>
+        </div>
+
+        <div class="analytics-card">
+            <h3>Bookings Today</h3>
+            <p id="todayBookings">0</p>
+        </div>
+    </div>
+
+    <h2>Bookings by Service</h2>
+    <div id="serviceBreakdown" class="analytics-list"></div>
+
+   <div class="card">
+    <h2>All Reservations</h2>
+    <div id="reservationList" class="admin-grid"></div>
+</div>
+
+</section>
+
+<script src="web.js"></script>
+</body>
+</html>
